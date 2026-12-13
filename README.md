@@ -75,7 +75,7 @@ Pressing Hyper+H displays this overlay on screen:
 |  HYPER KEY SHORTCUTS  (Caps Lock = Hyper)                         |
 |                                                                   |
 |  APP SWITCHING                  WINDOW MANAGEMENT                 |
-|  hyper + t   Terminal           hyper + g        Grid overlay     |
+|  hyper + t   Rex                hyper + g        Grid overlay     |
 |  hyper + b   Browser            hyper + arrows   Snap to half     |
 |  hyper + e   Editor             hyper + 1/2/3    Snap to thirds   |
 |  hyper + s   Slack              hyper + [  /  ]  Left/right 2/3   |
